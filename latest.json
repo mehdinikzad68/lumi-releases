@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1952-20261205.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.52/app-personal-release-round1952-20261205.apk",
-    "notesEn": "Lumi 1.9.52\n\n- Fixed a startup crash in the cleanup of retained audio from answered calls.\n- Reduced layout work while you drag the floating input menu. The menu keeps its drag bounds and tap behavior.\n- Frame diagnostics now report a single main-thread sample when the Agent panel and floating overlay are open together.",
-    "notesFa": "لومی ۱٫۹٫۵۲\n\n- کرش هنگام راه‌اندازی در پاک‌سازی صدای نگهداری‌شدهٔ تماس‌های پاسخ‌داده‌شده رفع شد.\n- کار چیدمان هنگام کشیدن منوی شناور کاهش یافت؛ محدودهٔ کشیدن و رفتار لمس منو حفظ شده است.\n- گزارش تشخیصی فریم اکنون هنگام باز بودن هم‌زمان پنل ایجنت و منوی شناور، یک نمونهٔ واحد از رشتهٔ اصلی گزارش می‌کند.",
-    "publishedAt": "2026-12-05T11:49:02Z",
-    "sha256": "7da4224a9fbac37cef00d33eb1ed5fe062f3d4e3237d509b366dbb5b0146d2e3",
-    "sizeBytes": 77403420,
-    "versionCode": 79,
-    "versionName": "1.9.52"
+    "apkFileName": "app-personal-release-round1953-20261205.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.53/app-personal-release-round1953-20261205.apk",
+    "notesEn": "Lumi 1.9.53\n\n- \"What Lumi did today\" page summarizing local activity.\n- Conversation search, plus save/share a conversation as a file with keys and recognizable secrets removed from the export.\n- Quiet hours and a unified initiation policy that respects Do Not Disturb, with a periodic digest.\n- Headset-only speech toggle and driving posture; approvals wait until driving ends and always need your explicit action.\n- Undo for reversible agent actions, Jalali date in agent context, and improved mixed Persian/Latin rendering.\n- \"Incorrect\" signal on an Agent answer sent to Mind review.\n- Quick Settings tile for the kill switch, and tapping a number in the message inbox opens call approval.\n- Settings restructured into a searchable section list; the three pinned items follow your most-used sections, and the settings file moved into Data & backup.\n- AI & models section redesigned: slots first, providers second, full-screen model catalog.\n- Timestamps on Agent and Live messages, sessions, notes and tasks.",
+    "notesFa": "لومی ۱٫۹٫۵۳\n\n- صفحهٔ «لومی امروز چه کرد» با خلاصهٔ فعالیت‌های محلی.\n- جست‌وجوی گفت‌وگو و ذخیره/هم‌رسانی گفت‌وگو به‌صورت فایل، با حذف کلیدها و رازهای شناخته‌شده از خروجی.\n- ساعت سکوت و سیاست آغازگری یکپارچه با احترام به «مزاحم نشو» و خلاصهٔ دوره‌ای.\n- کلید «فقط در هدفون حرف بزن» و وضعیت رانندگی؛ تأییدها تا پایان رانندگی صبر می‌کنند و همیشه به اقدام صریح تو نیاز دارند.\n- خنثی‌کردن کارهای برگشت‌پذیر، تاریخ شمسی در زمینهٔ ایجنت و بهبود نمایش متن ترکیبی فارسی و لاتین.\n- نشانهٔ «اشتباه است» روی پاسخ ایجنت به بازبینی ذهن لومی.\n- کاشی تنظیمات سریع برای کلید توقف و لمس شماره در صندوق پیام برای گشودن تأیید تماس.\n- بازطراحی تنظیمات به فهرست بخش‌های جست‌وجوپذیر؛ سه مورد سنجاق‌شده از پراستفاده‌ترین بخش‌ها پیروی می‌کنند و فایل تنظیمات به بخش «داده و پشتیبان» منتقل شد.\n- بازطراحی بخش هوش مصنوعی و مدل‌ها: خانه‌های مدل اول، ارائه‌دهنده‌ها دوم و کاتالوگ تمام‌صفحهٔ مدل‌ها.\n- نمایش ساعت و تاریخ روی پیام‌های ایجنت و لایو، نشست‌ها، یادداشت‌ها و کارها.",
+    "publishedAt": "2026-12-05T14:01:37Z",
+    "sha256": "9588ea79bd01f60d6d2fa70f2058101b14b4efe7b15a045ea6bbac1858dd3ae1",
+    "sizeBytes": 77541504,
+    "versionCode": 80,
+    "versionName": "1.9.53"
 }
