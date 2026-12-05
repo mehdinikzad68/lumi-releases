@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1948-20261202.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.48/app-personal-release-round1948-20261202.apk",
-    "notesEn": "Lumi 1.9.48\n\n- Live conversations now fill the space below the header when you return to a conversation between voice sessions. This removes the blank band beneath the messages.\n- The floating + button sits over the conversation area. You can scroll the last message clear of the floating controls.",
-    "notesFa": "لومی ۱٫۹٫۴۸\n\n- گفت‌وگوهای لایو حالا هنگام بازگشت به یک گفت‌وگو میان نشست‌های صوتی، فضای زیر سربرگ را پر می‌کنند. این تغییر نوار خالی زیر پیام‌ها را حذف می‌کند.\n- دکمهٔ شناور + روی ناحیهٔ گفت‌وگو قرار می‌گیرد. می‌توانید پیام آخر را طوری پیمایش کنید که از کنترل‌های شناور فاصله بگیرد.",
-    "publishedAt": "2026-12-04T08:26:11Z",
-    "sha256": "fdb631c77718a51d4b2b9819bffc3df2f42659fc751682724a0221605e3e518b",
-    "sizeBytes": 86280300,
-    "versionCode": 75,
-    "versionName": "1.9.48"
+    "apkFileName": "app-personal-release-round1950-20261204.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.50/app-personal-release-round1950-20261204.apk",
+    "notesEn": "Lumi 1.9.50\n\n- Agent notification intake is limited to the phone’s default SMS app and supported messengers. Ongoing notifications stay out of the inbox and chat, and updates to the same notification no longer announce again during the app session.\n- Status now opens Capability health, with permission and readiness checks, recovery links, cache size, and recent performance measurements. Diagnostics records floating-overlay frame timing, wake startup for the current session, and main-thread stalls lasting at least two seconds.\n- Updates and temporary speech audio have storage limits. Old update packages and abandoned speech scratch are removed on the next app launch.\n- Messages, answered-call records, Memory & role, and provider-key settings use your configured approval method. Sensitive voice readbacks ask for phone approval, and approval cards expire within two minutes of creation.\n- Call cards show the outgoing SIM and the grouped number before approval. Guard shows answering coverage per SIM. Starred callers and callers Lumi cannot identify ring normally. Lumi introduces itself when an outgoing Mode A call connects and plays a greeting before recording a message when it auto-answers. Ordinary Lumi speech stays blocked during calls.\n- Answered-call audio has a retention limit. Memory wipe describes what it erases. Recents and clipboard previews hide sensitive content, personal notifications are hidden on the lock screen, and AI provider settings list which keys to revoke if the phone is lost.",
+    "notesFa": "لومی ۱٫۹٫۵۰\n\n- ورود اعلان‌ها به ایجنت فقط به برنامهٔ پیامک پیش‌فرض گوشی و پیام‌رسان‌های پشتیبانی‌شده محدود شده است. اعلان‌های ماندگار وارد صندوق و گفت‌وگو نمی‌شوند و به‌روزرسانی یک اعلان دیگر دوباره اعلام نمی‌شود.\n- وضعیت حالا «سلامت قابلیت‌ها» را باز می‌کند: بررسی مجوزها و آمادگی، پیوندهای بازیابی، اندازهٔ حافظهٔ پنهان و سنجش‌های اخیر کارایی.\n- بسته‌های به‌روزرسانی و صدای موقت گفتار سقف ذخیره‌سازی دارند و فایل‌های قدیمی در اجرای بعدی برنامه پاک می‌شوند.\n- پیام‌ها، سوابق تماس‌های پاسخ‌داده‌شده، حافظه و نقش و تنظیمات کلید ارائه‌دهنده با روش تأیید تنظیم‌شدهٔ شما محافظت می‌شوند. بازخوانی صوتی حساس تأیید گوشی می‌خواهد و کارت‌های تأیید ظرف دو دقیقه منقضی می‌شوند.\n- کارت تماس پیش از تأیید، سیم‌کارت خروجی و شمارهٔ گروه‌بندی‌شده را نشان می‌دهد. تماس‌گیرندگان ستاره‌دار و ناشناس به‌طور عادی زنگ می‌خورند. لومی هنگام وصل‌شدن تماس خروجی خودش را معرفی می‌کند و در پاسخ خودکار، پیش از ضبط پیام خوشامد می‌گوید. گفتار عادی لومی هنگام تماس همچنان مسدود است.\n- صدای تماس‌های پاسخ‌داده‌شده سقف نگهداری دارد. پیش‌نمایش برنامه‌های اخیر و کلیپ‌بورد محتوای حساس را پنهان می‌کنند و اعلان‌های شخصی روی صفحهٔ قفل دیده نمی‌شوند.",
+    "publishedAt": "2026-12-05T09:14:26Z",
+    "sha256": "32c05042dc9d1b520975f4076cb339565b15b530a70630e671c43a9ae3a84195",
+    "sizeBytes": 77326572,
+    "versionCode": 77,
+    "versionName": "1.9.50"
 }
