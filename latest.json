@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1957-20261208.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.57/app-personal-release-round1957-20261208.apk",
-    "notesEn": "Lumi 1.9.57\n\nThis release targets the floating-element drag lag:\n\n- The working bubble and floating media button now apply position changes in the graphics layer during drag.\n- Full presence reads touch and camera-gesture transforms during placement, graphics updates, and gesture handling.\n- The Agent backdrop applies its audio-reactive opacity when it draws each frame.",
-    "notesFa": "لومی ۱٫۹٫۵۷\n\nاین نسخه کندی کشیدن اجزای شناور را هدف می‌گیرد:\n\n- حباب کار و دکمهٔ شناور رسانه اکنون تغییر موقعیت را در لایهٔ گرافیکی اعمال می‌کنند؛ دیگر با هر حرکت انگشت، بازترکیب کامل رخ نمی‌دهد.\n- نمای حضور کامل، تبدیل‌های لمس و ژست دوربین را مستقیم در مرحلهٔ جانمایی و رسم می‌خواند.\n- پشت‌زمینهٔ Agent شفافیت واکنش‌گر به صدا را هنگام رسم هر فریم اعمال می‌کند.\n\nحس نهایی کشیدن باید روی گوشی بررسی شود.",
-    "publishedAt": "2026-12-08T14:07:13Z",
-    "sha256": "40b041c31247a49d90c305cd496fe103b50d3cc1ba429bc9d12f7212b04422b2",
-    "sizeBytes": 35029783,
-    "versionCode": 84,
-    "versionName": "1.9.57"
+    "apkFileName": "app-personal-release-round1958-20261208.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.58/app-personal-release-round1958-20261208.apk",
+    "notesEn": "Lumi 1.9.58\n\n- Main chat and Live show the owner's messages and completed replies. Thinking rows, streaming assistant text, and tool progress are removed from the conversation.\n- Agent work remains recorded in Status and Diagnostics.\n- Empty assistant bodies are excluded when replies are saved or a conversation is reopened.\n- The app's language sets the default for Agent replies. The voice-stop confirmation and other built-in replies now have English and Persian text.",
+    "notesFa": "لومی ۱٫۹٫۵۸\n\n- چت اصلی و لایو فقط پیام‌های مالک و پاسخ‌های کامل را نشان می‌دهند. سطرهای «در حال فکر کردن»، متن ناتمام دستیار و پیشرفت ابزار از گفت‌وگو حذف شدند.\n- کارهای عامل همچنان در وضعیت و گزارش‌های تشخیصی ثبت می‌شوند.\n- بدنه‌های خالی پاسخ دستیار هنگام ذخیره یا باز کردن دوبارهٔ گفت‌وگو کنار گذاشته می‌شوند.\n- زبان برنامه پیش‌فرض پاسخ‌های عامل است. تأیید توقف صوتی و دیگر پاسخ‌های داخلی اکنون متن انگلیسی و فارسی دارند.",
+    "publishedAt": "2026-12-09T09:04:52Z",
+    "sha256": "4a1e7eb5637961d1f20bc8ddd1145db5de2d2fec5b78e0935665fd4b34237cc9",
+    "sizeBytes": 35052647,
+    "versionCode": 85,
+    "versionName": "1.9.58"
 }
