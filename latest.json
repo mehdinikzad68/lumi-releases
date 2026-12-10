@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1958-20261208.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.58/app-personal-release-round1958-20261208.apk",
-    "notesEn": "Lumi 1.9.58\n\n- Main chat and Live show the owner's messages and completed replies. Thinking rows, streaming assistant text, and tool progress are removed from the conversation.\n- Agent work remains recorded in Status and Diagnostics.\n- Empty assistant bodies are excluded when replies are saved or a conversation is reopened.\n- The app's language sets the default for Agent replies. The voice-stop confirmation and other built-in replies now have English and Persian text.",
-    "notesFa": "لومی ۱٫۹٫۵۸\n\n- چت اصلی و لایو فقط پیام‌های مالک و پاسخ‌های کامل را نشان می‌دهند. سطرهای «در حال فکر کردن»، متن ناتمام دستیار و پیشرفت ابزار از گفت‌وگو حذف شدند.\n- کارهای عامل همچنان در وضعیت و گزارش‌های تشخیصی ثبت می‌شوند.\n- بدنه‌های خالی پاسخ دستیار هنگام ذخیره یا باز کردن دوبارهٔ گفت‌وگو کنار گذاشته می‌شوند.\n- زبان برنامه پیش‌فرض پاسخ‌های عامل است. تأیید توقف صوتی و دیگر پاسخ‌های داخلی اکنون متن انگلیسی و فارسی دارند.",
-    "publishedAt": "2026-12-09T09:04:52Z",
-    "sha256": "4a1e7eb5637961d1f20bc8ddd1145db5de2d2fec5b78e0935665fd4b34237cc9",
-    "sizeBytes": 35052647,
-    "versionCode": 85,
-    "versionName": "1.9.58"
+    "apkFileName": "app-personal-release-round1961-20261210.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.61/app-personal-release-round1961-20261210.apk",
+    "notesEn": "Lumi 1.9.61\n\n- Vision bridge (default off): enable the loopback listener and generate a one-time pairing code in Protection. Authenticated commands arriving over TailSocks use Lumi's existing guardrails, including on-phone approval for level-3 actions, and bridge requests appear in Today Activity. Protection also offers immediate stop and pairing revocation.\n- Voice Live: the selected Agent model is the brain; Gemini Live transcribes the microphone and reads the final answer aloud verbatim in its language. The Brain and Voice labels name the actual model and voice, and missing Gemini Live or Agent setup is named in Persian before audio opens.\n- Visual Live uses Gemini Live as its brain. Deepgram continues to serve Notes transcription and independent English announcements.",
+    "notesFa": "لومی ۱٫۹٫۶۱\n\n- پل اتصال ویژن (پیش‌فرض خاموش): شنوندهٔ محلی را در بخش «حفاظت» فعال کنید و کد جفت‌سازی یک‌بارمصرف بسازید. فرمان‌های احرازشده‌ای که از راه TailSocks می‌رسند از همان حفاظ‌های موجود لومی می‌گذرند، از جمله تأیید روی گوشی برای اقدام‌های سطح سه، و درخواست‌های پل در «فعالیت امروز» دیده می‌شوند. توقف فوری و لغو جفت‌سازی هم در بخش حفاظت است.\n- لایو صوتی: مدل عامل انتخاب‌شده مغز است؛ Gemini Live گفتار را به متن تبدیل می‌کند و پاسخ نهایی را عیناً به زبان خودش با صدای بلند می‌خواند. برچسب‌های «مغز» و «صدا» نام واقعی مدل و صدا را نشان می‌دهند و اگر تنظیم Gemini Live یا مدل عامل آماده نباشد، پیش از بازشدن صدا مورد گمشده به فارسی گفته می‌شود.\n- لایو تصویری مغزش Gemini Live است. Deepgram همچنان برای تبدیل صدای یادداشت‌ها و اعلان‌های مستقل انگلیسی به کار می‌رود.",
+    "publishedAt": "2026-12-10T19:30:56Z",
+    "sha256": "b4a6e0c40a727585ce134771d23dabbf4f4e80496a324a8dcd61e18f6b5bfacc",
+    "sizeBytes": 35065483,
+    "versionCode": 88,
+    "versionName": "1.9.61"
 }
