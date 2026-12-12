@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1962-20261211.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.62/app-personal-release-round1962-20261211.apk",
-    "notesEn": "Lumi 1.9.62\n\n- Agent chat and Live now follow the language of your message, and use the selected app language when the message is too short or unclear. Explicit language requests and active skill language requirements still apply. Tool results and quoted text can be in another language without changing the reply language.\n- Voice Live reads the selected brain's answer verbatim. The AI-screen stop message and related Live and Agent statuses follow the current app language.",
-    "notesFa": "لومی ۱٫۹٫۶۲\n\n- چت عامل و لایو به زبان پیام شما پاسخ می‌دهند و وقتی پیام خیلی کوتاه یا نامشخص است، زبان برگزیدهٔ برنامه به کار می‌رود. درخواست صریح زبان و زبان الزامی مهارت فعال همچنان معتبر است. نتیجهٔ ابزارها و متن نقل‌شده می‌تواند به زبان دیگری باشد.\n- لایو صوتی پاسخ مغز انتخاب‌شده را عیناً می‌خواند. پیام توقف از صفحهٔ هوش مصنوعی و وضعیت‌های مرتبط لایو و عامل به زبان جاری برنامه نمایش داده می‌شوند.",
-    "publishedAt": "2026-12-12T09:39:41Z",
-    "sha256": "95f56b0db40c4aad8f08df0e76f72511875649c620e7511f5f853d03da140df8",
-    "sizeBytes": 35066063,
-    "versionCode": 89,
-    "versionName": "1.9.62"
+    "apkFileName": "app-personal-release-round1963-20261212.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.63/app-personal-release-round1963-20261212.apk",
+    "notesEn": "Lumi 1.9.63 (vc90)\n\nA failed Live call now keeps its real reason. The Diagnostics log records the connect stage (DNS, TCP, TLS, WebSocket handshake, setup or await-setup), the exception class, the HTTP code and a redacted server message; the screen shows a specific timeout, socket or setup error instead of only the generic \"could not connect\". API keys and tokens are stripped at the source before anything is logged. The camera Live path records the same detail, including the close reason and teardown.",
+    "notesFa": "لومی ۱٫۹٫۶۳\n\nیک تماس ناموفق لایو حالا دلیل واقعی‌اش را نگه می‌دارد. لاگ تشخیصی مرحلهٔ اتصال (DNS، TCP، TLS، دست‌تکانی وب‌سوکت، راه‌اندازی یا انتظار راه‌اندازی)، کلاس استثنا، کد HTTP و پیام سرور حذف‌شده را ثبت می‌کند؛ صفحه به‌جای فقط پیام عمومی «وصل نشد»، خطای مشخص زمان، سوکت یا راه‌اندازی را نشان می‌دهد. کلیدهای API و توکن‌ها پیش از ثبت، در مبدأ حذف می‌شوند. مسیر لایو دوربین هم همین جزئیات را ثبت می‌کند، از جمله دلیل بسته‌شدن و جمع‌کردن.",
+    "publishedAt": "2026-12-12T16:28:45Z",
+    "sha256": "49f5ffe7425d60c999076747eb7ba8ca8313e4b9ad34073faf6fd485319d4f37",
+    "sizeBytes": 35068203,
+    "versionCode": 90,
+    "versionName": "1.9.63"
 }
