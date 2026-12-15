@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1963-20261212.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.63/app-personal-release-round1963-20261212.apk",
-    "notesEn": "Lumi 1.9.63 (vc90)\n\nA failed Live call now keeps its real reason. The Diagnostics log records the connect stage (DNS, TCP, TLS, WebSocket handshake, setup or await-setup), the exception class, the HTTP code and a redacted server message; the screen shows a specific timeout, socket or setup error instead of only the generic \"could not connect\". API keys and tokens are stripped at the source before anything is logged. The camera Live path records the same detail, including the close reason and teardown.",
-    "notesFa": "لومی ۱٫۹٫۶۳\n\nیک تماس ناموفق لایو حالا دلیل واقعی‌اش را نگه می‌دارد. لاگ تشخیصی مرحلهٔ اتصال (DNS، TCP، TLS، دست‌تکانی وب‌سوکت، راه‌اندازی یا انتظار راه‌اندازی)، کلاس استثنا، کد HTTP و پیام سرور حذف‌شده را ثبت می‌کند؛ صفحه به‌جای فقط پیام عمومی «وصل نشد»، خطای مشخص زمان، سوکت یا راه‌اندازی را نشان می‌دهد. کلیدهای API و توکن‌ها پیش از ثبت، در مبدأ حذف می‌شوند. مسیر لایو دوربین هم همین جزئیات را ثبت می‌کند، از جمله دلیل بسته‌شدن و جمع‌کردن.",
-    "publishedAt": "2026-12-12T16:28:45Z",
-    "sha256": "49f5ffe7425d60c999076747eb7ba8ca8313e4b9ad34073faf6fd485319d4f37",
-    "sizeBytes": 35068203,
-    "versionCode": 90,
-    "versionName": "1.9.63"
+    "apkFileName": "app-personal-release-round1964-20261214.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.64/app-personal-release-round1964-20261214.apk",
+    "notesEn": "Lumi 1.9.64 (vc91)\n\nLive establishment is now resilient on slow routes. The establishment watchdog window is 30 s (was 15 s), and an establishment timeout gets exactly one automatic retry on a fresh socket; no other failure kind is retried. The watchdog line now reports what the socket actually observed: stage, setup_sent, frames_received, bytes_received, elapsed_ms and attempt. While retrying, the screen says \"The Live route is slow — retrying the connection…\" in both app languages, and the camera path exposes the same retry state.\n\nThe 2026-12-14 phone logs showed the socket opening but setupComplete never arriving inside 15 s on the VPN route; this round gives that route more room and one clean second chance, and makes the next log say exactly where it stalled.",
+    "notesFa": "لومی ۱٫۹٫۶۴\n\nبرقراری نشست لایو حالا در مسیرهای کند پایدارتر است. پنجرهٔ نگهبان برقراری از ۱۵ به ۳۰ ثانیه رسید و در صورت توقف برقراری، دقیقاً یک بار تلاش دوبارهٔ خودکار با سوکت تازه انجام می‌شود؛ هیچ نوع خطای دیگری تلاش دوباره ندارد. خط نگهبان اکنون مرحله، ارسال تنظیمات، تعداد فریم و بایت دریافتی، زمان سپری‌شده و شمارهٔ تلاش را ثبت می‌کند و هنگام تلاش دوباره صفحه می‌گوید «مسیر لایو کند است — در حال تلاش دوباره برای اتصال…». مسیر لایو دوربین هم همین وضعیت را نشان می‌دهد. گزارش‌های گوشی در ۱۴ دسامبر نشان می‌داد سوکت باز می‌شد اما تأیید تنظیم نشست در ۱۵ ثانیه نمی‌رسید؛ این دور به آن مسیر فرصت بیشتر و یک شانس دوبارهٔ تمیز می‌دهد.",
+    "publishedAt": "2026-12-15T11:25:10Z",
+    "sha256": "9510edbe5291c550bb038d9ddfb2151dc393d2cf17ddb32c2f7d60388bc79332",
+    "sizeBytes": 35068767,
+    "versionCode": 91,
+    "versionName": "1.9.64"
 }
