@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1967-20261216.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.67/app-personal-release-round1967-20261216.apk",
-    "notesEn": "Lumi 1.9.67 (vc94)\n\nCamera Live now hears the room. The camera Gemini session only started the playback half of the audio path, so the model received video frames but zero audio — the session was established yet completely idle. LiveAudioIo.startCapture is now wired into CameraGeminiSessionManager, mirroring voice Live and Deepgram, the frame feed is verified end to end, and a startCapture failure is reported loudly through Diagnostics instead of failing silently. Harness tests cover the new wiring.",
-    "notesFa": "لومی ۱٫۹٫۶۷\n\nلایو دوربین اکنون صدای محیط را می‌شنود. نشست جمینای دوربین فقط نیمهٔ پخش مسیر صوتی را راه می‌انداخت، پس مدل فریم‌های ویدیو را می‌گرفت اما هیچ صدایی نمی‌رسید — نشست برقرار بود ولی کاملاً بی‌کار می‌ماند. اکنون LiveAudioIo.startCapture در CameraGeminiSessionManager وصل شده است، مانند لایو صوتی و Deepgram؛ تغذیهٔ فریم تا انتها راستی‌آزمایی شده و خرابی startCapture به‌جای سکوت، با صدای بلند در Diagnostics گزارش می‌شود. آزمون‌های مهار هم سیم‌کشی تازه را پوشش می‌دهند.",
-    "publishedAt": "2026-12-20T09:10:39Z",
-    "sha256": "98e4e275025146691804e3b2a8588f47d2b26a894d0fcc1161c36ae9b5713a84",
-    "sizeBytes": 35070231,
-    "versionCode": 94,
-    "versionName": "1.9.67"
+    "apkFileName": "app-personal-release-round1968-20261216.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.68/app-personal-release-round1968-20261216.apk",
+    "notesEn": "Lumi 1.9.68 (vc95)\n\nAmbient listening is now a full on-screen experience. The listening state is plumbed through to a live pill with status, elapsed time and transcript; when a run finishes, a gold glow plays and the result card opens automatically; the last three results persist in a stack; a gesture hint sheet, per-state notifications and quiet/stopped states round out the flow. The THINKING state is wired in. Harness tests cover the new behavior.",
+    "notesFa": "لومی ۱٫۹٫۶۸\n\nگوش‌دادن محیطی اکنون یک تجربهٔ کامل روی صفحه است. وضعیت گوش‌دادن تا قرص زنده کشیده شده است — با وضعیت، زمان سپری‌شده و رونوشت؛ هنگام پایان اجرا، درخشش طلایی پخش می‌شود و کارت نتیجه خودکار باز می‌شود؛ سه نتیجهٔ آخر در یک پشته نگه داشته می‌شوند؛ برگهٔ راهنمای ژست، اعلان‌های هر وضعیت و وضعیت‌های آرام/متوقف جریان را کامل می‌کنند. وضعیت THINKING هم وصل شده است. آزمون‌های مهار رفتار تازه را پوشش می‌دهند.",
+    "publishedAt": "2026-12-20T09:12:50Z",
+    "sha256": "0774e110369bd2993bc559b1dc8261a524b710576af4018a677a1919b514d74a",
+    "sizeBytes": 35101503,
+    "versionCode": 95,
+    "versionName": "1.9.68"
 }
