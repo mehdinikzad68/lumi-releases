@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1968-20261216.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.68/app-personal-release-round1968-20261216.apk",
-    "notesEn": "Lumi 1.9.68 (vc95)\n\nAmbient listening is now a full on-screen experience. The listening state is plumbed through to a live pill with status, elapsed time and transcript; when a run finishes, a gold glow plays and the result card opens automatically; the last three results persist in a stack; a gesture hint sheet, per-state notifications and quiet/stopped states round out the flow. The THINKING state is wired in. Harness tests cover the new behavior.",
-    "notesFa": "لومی ۱٫۹٫۶۸\n\nگوش‌دادن محیطی اکنون یک تجربهٔ کامل روی صفحه است. وضعیت گوش‌دادن تا قرص زنده کشیده شده است — با وضعیت، زمان سپری‌شده و رونوشت؛ هنگام پایان اجرا، درخشش طلایی پخش می‌شود و کارت نتیجه خودکار باز می‌شود؛ سه نتیجهٔ آخر در یک پشته نگه داشته می‌شوند؛ برگهٔ راهنمای ژست، اعلان‌های هر وضعیت و وضعیت‌های آرام/متوقف جریان را کامل می‌کنند. وضعیت THINKING هم وصل شده است. آزمون‌های مهار رفتار تازه را پوشش می‌دهند.",
-    "publishedAt": "2026-12-20T09:12:50Z",
-    "sha256": "0774e110369bd2993bc559b1dc8261a524b710576af4018a677a1919b514d74a",
-    "sizeBytes": 35101503,
-    "versionCode": 95,
-    "versionName": "1.9.68"
+    "apkFileName": "app-personal-release-round1969-20261217.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.69/app-personal-release-round1969-20261217.apk",
+    "notesEn": "Lumi 1.9.69 (vc96)\n\nLive no-audio and no-response fixes from the independent HAL-2.0 review. The injection gate, the test-first injection and video shapes, the failure label, ping/pong logging, loud send failures, the inject condition and the R8 check are all addressed, with a new harness covering the round. Suites pass 1,983 per flavor with zero failures.",
+    "notesFa": "لومی ۱٫۹٫۶۹\n\nاصلاح‌های لایوِ بدون صدا و بدون پاسخ از بازبینی مستقل HAL-2.0. دروازهٔ تزریق، شکل‌های تزریق و ویدیو با آزمون‌اول، برچسب خرابی، ثبت ping/pong، خرابی‌های بلندِ ارسال، شرط تزریق و بررسی R8 همگی رسیدگی شدند و یک مهار تازه این دور را پوشش می‌دهد. سوئیت‌ها در هر طعم ۱٬۹۸۳ آزمون با صفر خرابی می‌گذرند.",
+    "publishedAt": "2026-12-20T09:40:46Z",
+    "sha256": "21d9b58f1e0f330d45d30eff7e2901eec1c20f3046f7984d7cef163f9e725880",
+    "sizeBytes": 35102203,
+    "versionCode": 96,
+    "versionName": "1.9.69"
 }
