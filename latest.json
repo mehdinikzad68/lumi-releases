@@ -1,11 +1,11 @@
 {
-    "apkFileName": "app-personal-release-round1969-20261217.apk",
-    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.69/app-personal-release-round1969-20261217.apk",
-    "notesEn": "Lumi 1.9.69 (vc96)\n\nLive no-audio and no-response fixes from the independent HAL-2.0 review. The injection gate, the test-first injection and video shapes, the failure label, ping/pong logging, loud send failures, the inject condition and the R8 check are all addressed, with a new harness covering the round. Suites pass 1,983 per flavor with zero failures.",
-    "notesFa": "لومی ۱٫۹٫۶۹\n\nاصلاح‌های لایوِ بدون صدا و بدون پاسخ از بازبینی مستقل HAL-2.0. دروازهٔ تزریق، شکل‌های تزریق و ویدیو با آزمون‌اول، برچسب خرابی، ثبت ping/pong، خرابی‌های بلندِ ارسال، شرط تزریق و بررسی R8 همگی رسیدگی شدند و یک مهار تازه این دور را پوشش می‌دهد. سوئیت‌ها در هر طعم ۱٬۹۸۳ آزمون با صفر خرابی می‌گذرند.",
-    "publishedAt": "2026-12-20T09:40:46Z",
-    "sha256": "21d9b58f1e0f330d45d30eff7e2901eec1c20f3046f7984d7cef163f9e725880",
-    "sizeBytes": 35102203,
-    "versionCode": 96,
-    "versionName": "1.9.69"
+    "apkFileName": "app-personal-release-round1971-20261217.apk",
+    "apkUrl": "https://github.com/mehdinikzad68/lumi-releases/releases/download/v1.9.71/app-personal-release-round1971-20261217.apk",
+    "notesEn": "Lumi 1.9.71 (vc98)\n\nP1 hardening from the independent review. Widget receivers now require a signature permission, so only code signed with the app key can command them. Deep-link requests (open Live, open route, open update) now require a one-time token, accepted exactly once. The kill switch and the thermal-critical path both stop an active camera Gemini session. On the lock screen only the avatar and wave are shown — no transcript text, no result summary, no content of any kind. Suites pass 1,993 per flavor with zero failures.",
+    "notesFa": "لومی ۱٫۹٫۷۱\n\nمقاوم‌سازی P1 از بازبینی مستقل. گیرنده‌های ویجت اکنون مجوز امضا می‌خواهند، پس فقط کدِ امضاشده با کلید برنامه می‌تواند به آن‌ها فرمان دهد. درخواست‌های دیپ‌لینک (بازکردن لایو، بازکردن مسیر، بازکردن به‌روزرسانی) اکنون به توکن یک‌بارمصرف نیاز دارند که دقیقاً یک بار پذیرفته می‌شود. کلید قطع و مسیر بحرانیِ حرارتی هر دو نشست فعال جمینای دوربین را متوقف می‌کنند. در صفحهٔ قفل فقط آواتار و موج نشان داده می‌شود — بدون متن رونوشت، بدون خلاصهٔ نتیجه، بدون هیچ محتوایی. سوئیت‌ها در هر طعم ۱٬۹۹۳ آزمون با صفر خرابی می‌گذرند.",
+    "publishedAt": "2026-12-20T09:43:21Z",
+    "sha256": "3a0b880d549a09ab70294664c05b2eb77e5031126e943661df5e1ae0ca185763",
+    "sizeBytes": 35118619,
+    "versionCode": 98,
+    "versionName": "1.9.71"
 }
